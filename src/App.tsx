@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { AlertCircle, MessageSquareText, RefreshCw, Search, Send, Wifi } from "lucide-react";
+import { AlertCircle, MessageSquareText, RefreshCw, Search, Send } from "lucide-react";
 import { useInbox } from "./hooks/useInbox";
 import { isSupabaseConfigured, supabase } from "./lib/supabase";
 import type { Contact } from "./types/whatsapp";

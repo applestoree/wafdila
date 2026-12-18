@@ -31,6 +31,7 @@ export function useInbox() {
   }, []);
 
   useEffect(() => {
+    if (!isSupabaseConfigured) return;
     void refresh();
     const channel = supabase.channel("wafdila-inbox")
       .on("postgres_changes", { event: "*", schema: "public", table: "trx_whatsapp_contacts" }, () => void refresh())
